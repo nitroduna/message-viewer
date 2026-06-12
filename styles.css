@@ -32,34 +32,6 @@ body {
   animation: fadeUp 0.35s ease both;
 }
 
-/* ── Back button ───────────────────────────────────── */
-.back-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  font-family: inherit;
-  font-size: 0.875rem;
-  font-weight: 500;
-  color: #6366f1;
-  background: transparent;
-  border: none;
-  cursor: pointer;
-  padding: 0.35rem 0.75rem;
-  border-radius: 0.5rem;
-  transition: background 0.18s, color 0.18s;
-  align-self: flex-start;
-  margin-left: -0.5rem;
-}
-
-.back-btn:hover {
-  background: #eef2ff;
-  color: #4f46e5;
-}
-
-.back-btn:active {
-  background: #e0e7ff;
-}
-
 /* ── Message area ──────────────────────────────────── */
 .message-wrapper {
   display: flex;
