@@ -1,0 +1,114 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f0f4ff 0%, #faf5ff 100%);
+  padding: 1.5rem;
+  color: #1e1e2e;
+}
+
+/* ── Card ─────────────────────────────────────────── */
+.card {
+  background: #ffffff;
+  border-radius: 1.25rem;
+  box-shadow:
+    0 4px 6px -1px rgba(0, 0, 0, 0.07),
+    0 10px 40px -4px rgba(99, 102, 241, 0.12);
+  padding: 2.5rem 2rem 2.5rem;
+  max-width: 560px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  position: relative;
+  animation: fadeUp 0.35s ease both;
+}
+
+/* ── Back button ───────────────────────────────────── */
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #6366f1;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0.35rem 0.75rem;
+  border-radius: 0.5rem;
+  transition: background 0.18s, color 0.18s;
+  align-self: flex-start;
+  margin-left: -0.5rem;
+}
+
+.back-btn:hover {
+  background: #eef2ff;
+  color: #4f46e5;
+}
+
+.back-btn:active {
+  background: #e0e7ff;
+}
+
+/* ── Message area ──────────────────────────────────── */
+.message-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  text-align: center;
+  padding: 1rem 0.5rem 0.5rem;
+}
+
+.icon {
+  font-size: 2.75rem;
+  line-height: 1;
+  filter: drop-shadow(0 2px 6px rgba(99, 102, 241, 0.25));
+}
+
+.message {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: #374151;
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+
+.message.error {
+  color: #ef4444;
+  font-style: italic;
+}
+
+/* ── Animation ─────────────────────────────────────── */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ── Responsive ────────────────────────────────────── */
+@media (max-width: 480px) {
+  .card {
+    padding: 2rem 1.25rem;
+  }
+
+  .message {
+    font-size: 1rem;
+  }
+}
+
